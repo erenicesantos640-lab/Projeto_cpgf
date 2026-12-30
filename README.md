@@ -4,7 +4,7 @@
 
 ## 1. O problema
 
- Este projeto analisa os gastos do Cartão de Pagamento do Governo Federal (CPGF) ano de 2025. Os dados foram baixados do Portal da Transparência, carregados em um banco de dados MySQL e organizados nas camadas Raw, Silver e Gold. No final, foram gerados gráficos e uma análise dos principais gastos, dos órgãos que mais gastaram e dos favorecidos que mais receberam.
+ Este projeto analisa os gastos do Cartão de Pagamento do Governo Federal (CPGF) no ano de 2025. Os dados foram baixados do Portal da Transparência, carregados em um banco de dados MySQL e organizados nas camadas Raw, Silver e Gold. No final, foram gerados gráficos e uma análise dos principais gastos, dos órgãos que mais gastaram e dos favorecidos que mais receberam.
 
 ## 2. Tecnologias e técnicas
 
